@@ -1,0 +1,8 @@
+{
+  "name": "HIVEN — Luxury Raw Honey & Artisanal Chocolates",
+  "description": "A luxury 3D e-commerce boutique for raw wildflower honey, hazelnut cocoa spreads, artisanal chocolates, and curated gift hampers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
