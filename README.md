@@ -20,6 +20,14 @@ Full-stack e-commerce platform preserving the signature **HIVEN** visual identit
    npm run build
    npm start
    ```
+   <img width="1866" height="951" alt="Screenshot 2026-12-06 223302" src="https://github.com/user-attachments/assets/39ba0f10-665f-4cb4-ae2c-d30dcca77b85" />
+
+   <img width="1890" height="967" alt="Screenshot 2026-12-06 223323" src="https://github.com/user-attachments/assets/5661034b-7aca-40e9-92e1-8f06668ef32b" />
+
+   <img width="1885" height="967" alt="Screenshot 2026-12-06 223354" src="https://github.com/user-attachments/assets/1f263112-11c7-4523-afd6-ffe35071e879" />
+
+
+
 
 ## Admin Portal First-Run Setup
 Navigate to `/admin`. If no administrator account exists yet, an inline **Claim Primary Administrator** form lets you create the store owner account securely (hashed with bcryptjs) and locks once claimed.
